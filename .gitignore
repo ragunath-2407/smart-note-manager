@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+ENV/
+notes.db
+.env
+dist/
+node.js
+node_modules/
+.DS_Store
